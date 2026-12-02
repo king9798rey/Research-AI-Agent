@@ -1,0 +1,9 @@
+requests
+streamlit
+fastapi
+uvicorn
+langchain-groq
+langgraph
+python-dotenv
+beautifulsoup4
+pydantic
