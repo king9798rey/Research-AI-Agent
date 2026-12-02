@@ -224,7 +224,7 @@ The generated research report includes:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**AYUSH YADAV**
 
 AI Research Assistant — Agentic AI Project
 
